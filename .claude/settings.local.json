@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "WebSearch",
+      "WebFetch(domain:ai.google.dev)",
+      "WebFetch(domain:platform.openai.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:googleapis.github.io)",
+      "Bash(poetry install:*)",
+      "Bash(poetry lock:*)",
+      "Bash(poetry run python:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(.venvScriptspython -c \"from pipeeye.utils.exif import extract_exif, ImageMetadata; print\\(''exif OK''\\)\")",
+      "Bash(python:*)",
+      "Bash(del pipeeyeutilsexif.py pipeeyepromptssequence.py pipeeyeanalyzerssequence.py test_sequence.py)"
+    ]
+  }
+}
