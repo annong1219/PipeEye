@@ -1,0 +1,25 @@
+[project]
+name = "pipeeye"
+version = "0.1.0"
+description = "배관 공사 성과심사 사진 평가 프로그램"
+authors = [
+    {name = "annong1219", email = "annong1219@gmail.com"}
+]
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=1.0.0",
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "pillow>=10.0.0",
+    "opencv-python-headless>=4.8.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+pipeeye = "pipeeye.cli:app"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
